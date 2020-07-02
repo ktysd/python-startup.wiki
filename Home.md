@@ -16,7 +16,8 @@ Python は，単体で PC にインストールしても使えますが（かつ
 
 
 ### 目次
-1. [Colab のインストール](colab/install.md)
-2. [Python を使ってみよう](python/startup.md)
+[[1. Colab のインストール]]
+
+[[2. Python を使ってみよう]]
 
 まだまだ工事中
