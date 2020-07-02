@@ -1,7 +1,3 @@
-# Colab のインストール
-
-[[目次にもどる](../README.md)]
-
 ### Gmail アカウントの取得
 
 * Colab (Google Colaboratory) は，Google のクラウドサービスなので，Gmail アカウントが必要になります．
