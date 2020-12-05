@@ -9,7 +9,18 @@
 
 Python は，単体で PC にインストールしても使えますが（かつてはそれが主流だった），ここではメディア授業を考慮して，Python をウェブブラウザから Colab 経由で実行する方法を学びます．
 
-次の作業を，順番に行ってください．
+---
 
-* <del>1. Colab のインストール</del> Googleの仕様変更で不要になりました．  
-* [[2. Python を使ってみよう]]
+次のリンクをクリックして，体験用の Colab ファイルを起動してください．
+
+> **ウェブブラウザは Chrome を推奨します！**　※標準ブラウザは不具合を起こすかも知れません．
+
+- [&raquo; Python 練習帳](https://colab.research.google.com/github/ktysd/python-startup/blob/master/python/python_howto.ipynb) （クラウド）
+
+  - コードセルを順番に実行していくと，Python による数値計算が体験できます．
+  - 実行時のスクリーンショットは [&raquo; こちら](http://htmlpreview.github.com/?https://github.com/ktysd/python-startup/blob/master/python/python_howto_ANS.html)． ※Colab とは若干異なる見た目ですが，コードセルの入出力は同じです．
+
+
+***
+
+[[Python / Colab 超入門|Home]] の内容は以上です．
