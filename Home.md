@@ -14,7 +14,7 @@ Python は，単体で PC にインストールしても使えますが（かつ
 * [[1. Colab の使い方]]
 * [[2. Python を使ってみよう]]
 
-[上記のデモ動画](https://youtu.be/oAT4GEb-7cU)
+[上記のデモ動画](https://youtu.be/w6n2fo3nRYA)
 
 ### お知らせ
 * [2020-12-05] Googleの仕様変更があったので，若干記述を改めました．
