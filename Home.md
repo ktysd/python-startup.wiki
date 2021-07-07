@@ -1,8 +1,9 @@
 # Python / Colab 超入門
 
-#### 学習内容の流れを動画で確認できます
+学習の流れを，動画で確認できます
 
-[![](https://user-images.githubusercontent.com/20412953/124697636-19d1e400-df22-11eb-9569-fe3bf0b2dfe0.png)](https://youtu.be/eCtXaUYGRGE)
+> [Python / Colab 超入門デモ - YouTube](https://youtu.be/eCtXaUYGRGE)<br/>
+> [![](https://user-images.githubusercontent.com/20412953/124697636-19d1e400-df22-11eb-9569-fe3bf0b2dfe0.png)](https://youtu.be/eCtXaUYGRGE)
 
 ### 学習内容
 
