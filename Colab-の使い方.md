@@ -47,4 +47,4 @@
 
 Colabの使い方は以上です．
 
-[[&raquo; 2. Python を使ってみよう|2. Python を使ってみよう]]
+[[&raquo; Python を使ってみよう|Python を使ってみよう]]
